@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Pink Blossom Café</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #ffe4ec;
+            color: #333;
+        }
+
+        nav {
+            background-color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav h1 {
+            color: #ff4f81;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff4f81;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h2 {
+            font-size: 55px;
+            color: #ff4f81;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        .hero button {
+            background-color: #ff4f81;
+            color: white;
+            border: none;
+            padding: 15px 28px;
+            border-radius: 12px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .hero button:hover {
+            background-color: #e63b70;
+            transform: scale(1.05);
+        }
+
+        .hero img {
+            width: 320px;
+            border-radius: 25px;
+            margin-top: 35px;
+            box-shadow: 0px 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .menu-section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .menu-section h2 {
+            color: #ff4f81;
+            font-size: 40px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .card {
+            background-color: white;
+            width: 260px;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 15px;
+        }
+
+        .card h3 {
+            color: #ff4f81;
+        }
+
+        .contact-button {
+            background-color: #ff4f81;
+            color: white;
+            border: none;
+            padding: 15px 28px;
+            border-radius: 12px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .contact-button:hover {
+            background-color: #e63b70;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background-color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <nav>
+
+        <h1>Pink Blossom Café ☕</h1>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </nav>
+
+    <section class="hero" id="home">
+
+        <h2>Sweet Drinks & Cozy Vibes ✨</h2>
+
+        <p>
+            Welcome to the cutest café in town.
+        </p>
+
+        <button onclick="goToMenu()">
+            View Menu
+        </button>
+
+        <br>
+
+        <img 
+        src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085"
+        alt="Coffee">
+
+    </section>
+
+    <section class="menu-section" id="menu">
+
+        <h2>Our Specials</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <img 
+                src="https://images.unsplash.com/photo-1511920170033-f8396924c348"
+                alt="Coffee">
+
+                <h3>Pink Latte</h3>
+
+                <p>
+                    Creamy strawberry flavored latte.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <img 
+                src="https://images.unsplash.com/photo-1504674900247-0877df9cc836"
+                alt="Dessert">
+
+                <h3>Berry Pancakes</h3>
+
+                <p>
+                    Soft pancakes with fresh berries.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <img 
+                src="https://images.unsplash.com/photo-1481391032119-d89fee407e44"
+                alt="Cake">
+
+                <h3>Rose Cake</h3>
+
+                <p>
+                    Beautiful pink velvet cake slices.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="menu-section" id="menu">
+
+        <h2>Our Menu ☕</h2>
+    
+        <div class="cards">
+    
+            <div class="card">
+    
+                <img 
+                src="https://images.unsplash.com/photo-1511920170033-f8396924c348"
+                alt="Pink Latte">
+    
+                <h3>Pink Latte</h3>
+    
+                <p>
+                    Creamy strawberry flavored latte.
+                </p>
+    
+                <h4>₹249</h4>
+    
+            </div>
+    
+            <div class="card">
+    
+                <img 
+                src="https://images.unsplash.com/photo-1504674900247-0877df9cc836"
+                alt="Berry Pancakes">
+    
+                <h3>Berry Pancakes</h3>
+    
+                <p>
+                    Soft pancakes with fresh berries.
+                </p>
+    
+                <h4>₹329</h4>
+    
+            </div>
+    
+            <div class="card">
+    
+                <img 
+                src="https://images.unsplash.com/photo-1481391032119-d89fee407e44"
+                alt="Rose Cake">
+    
+                <h3>Rose Cake</h3>
+    
+                <p>
+                    Beautiful pink velvet cake slices.
+                </p>
+    
+                <h4>₹199</h4>
+    
+            </div>
+    
+            <div class="card">
+    
+                <img 
+                src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085"
+                alt="Iced Coffee">
+    
+                <h3>Iced Coffee</h3>
+    
+                <p>
+                    Chilled coffee with whipped cream.
+                </p>
+    
+                <h4>₹179</h4>
+    
+            </div>
+    
+            <div class="card">
+    
+                <img 
+                src="https://images.unsplash.com/photo-1551024601-bec78aea704b"
+                alt="Croissant">
+    
+                <h3>Butter Croissant</h3>
+    
+                <p>
+                    Freshly baked buttery croissant.
+                </p>
+    
+                <h4>₹149</h4>
+    
+            </div>
+    
+            <div class="card">
+    
+                <img 
+                src="https://images.unsplash.com/photo-1464306076886-da185f6a9d05"
+                alt="Milkshake">
+    
+                <h3>Pink Milkshake</h3>
+    
+                <p>
+                    Sweet strawberry milkshake topped with cream.
+                </p>
+    
+                <h4>₹229</h4>
+    
+            </div>
+    
+        </div>
+    
+    </section>
+
+    <section class="menu-section" id="contact">
+
+        <h2>Contact Us 💌</h2>
+
+        <p>
+            Visit us for cozy vibes and sweet treats.
+        </p>
+
+        <button class="contact-button" onclick="showNumber()">
+            Call Now
+        </button>
+
+    </section>
+
+    <footer>
+        Made with 💖 by Divyaa
+    </footer>
+
+    <script>
+
+        function showNumber() {
+            alert("📞 9004828903");
+        }
+    
+        function goToMenu() {
+    
+            alert("✨ Welcome to our delicious menu ✨");
+    
+            document.getElementById("menu").scrollIntoView({
+                behavior: "smooth"
+            });
+    
+        }
+    
+    </script>
+
+</body>
+
+</html>
